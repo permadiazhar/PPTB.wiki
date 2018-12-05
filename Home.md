@@ -2,8 +2,8 @@
 
 oleh : Permadi Tri Prasojo (18115010) & Muchammad Azhar Nurkemal (18115013)
 
-Telecommunication Engineering, 
-Institut Teknologi Bandung '15
+Telecommunication Engineering '15, 
+Institut Teknologi Bandung. 
 
 Latar Belakang :
 
@@ -20,7 +20,7 @@ maka dari itu, dibuatlah aplikasi ini yang kami beri judul "AndroEmergency".
 
 <img src="https://firebasestorage.googleapis.com/v0/b/pptb-e7242.appspot.com/o/Regist%20user.PNG?alt=media&token=d25f975e-fe24-4b12-8cbf-ae452bd74dd4" width="150" height="300">
 
-### Activity 3 : MainActivity.java & MainActivity2.java
+### Activity 3 : MainActivity2.java & MainActivity.java
 
 <img src="https://firebasestorage.googleapis.com/v0/b/pptb-e7242.appspot.com/o/MainActivity2.PNG?alt=media&token=2f62dd2d-723d-4ea4-bad9-a8dcdfeed2be" width="150" height="300">
 <img src="https://firebasestorage.googleapis.com/v0/b/pptb-e7242.appspot.com/o/MainActivity.PNG?alt=media&token=73dd0d84-bb11-4c51-9267-9d69a298d3e6" width="150" height="300">
